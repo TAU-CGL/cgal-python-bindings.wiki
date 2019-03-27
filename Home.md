@@ -1,42 +1,55 @@
-# Welcome
+# About CGAL TAU Python Bindings
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+This repository contains software for binding **CGAL** TAU components (written in C++) with **Python**.
+In particular it contains source code for the bindings, examples, tests, and benchmarks.
 
-## Wiki features
+## Installing
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+Naturally, you need to install **Python** and **CGAL** before attempting to use the bindings. 
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+### Install **Python** & **Pip**
 
-Go ahead and try:
+We use Python 3.
+
+#### Ubuntu 
+
+Install **Python** via the standard `apt-get` installation procedure. Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Install **Python** modules via **Pip**.
+
 
 ```
-$ git clone https://mytaucgl@bitbucket.org/mytaucgl/cgal-python-bindings.git/wiki
+#!bash
+
+# Install Python 3
+> sudo apt-get install python3
+# Verify
+> python3 --version
+# Set up your system to build binary Python packages
+> sudo apt-get install -y python3-dev
+# Install Pip
+> curl -LO https://bootstrap.pypa.io/get-pip.py
+> python3 get-pip.py --user
+# Upgrade (not really necessary---already up-to-date)
+> pip3 install -U pip --user
+# Verify
+> pip3 --version
+> which pip3
+# Install popular Python packages
+> pip3 install --user numpy
+> pip3 install --user pipenv
+> pip3 install --user pytest
+> pip3 install --user pybind11
+
 ```
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+We have compared three different procedures to create Python bindings, namely:
+1. **Boost Python **
+2. **Pybind11**
+3. **Swig **
 
-## Syntax highlighting
+In order to use **Boost Python** you need to install it. **Boost** is a dependency of **CGAL**. When you install CGAL, it is recommended installing all **Boost** components. If not installed already though, install the **Python* component `python35`.
 
+## Benchmarks
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+## Bindings
 
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+## Tests

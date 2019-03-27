@@ -46,7 +46,7 @@ We have compared three different procedures to create Python bindings, namely:
 2. **Pybind11**
 3. **Swig **
 
-In order to use **Boost Python** you need to install it. **Boost** is a dependency of **CGAL**. When you install CGAL, it is recommended installing all **Boost** components. If not installed already though, install the **Python* component `python35`.
+In order to use **Boost Python** you need to install it. **Boost** is a dependency of **CGAL**. When you install CGAL, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python35`.
 
 ## Benchmarks
 

@@ -41,6 +41,8 @@ Install **Python** via the standard `apt-get` installation procedure. Install **
 
 ```
 
+### Binding Products
+
 We have compared three different products to create Python bindings, namely:
 
 1. **Boost Python **

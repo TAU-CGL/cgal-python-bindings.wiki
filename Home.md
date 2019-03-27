@@ -55,11 +55,24 @@ Pybind11 is a header-only product.
 
 #### Ubuntu 
 
+Python bindings require Boost version 1.64 or higher. This version does not come by default with Ubuntu 16.04, so you need to install it from sources. The following installs version 6.8 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
+
 ```
 #!bash
 
+# Install Boost
+> mkdir -p ~/tmp/src/boost
+> cd ~/tmp/src
+> curl -SL boost_1_68_0.tar.gz https://sourceforge.net/projects/boost/files/boost/1.68.0/boost_1_68_0.tar.gz | tar -xzC boost
+> cd ~/tmp/src/boost/boost_1_68_0
+> ./bootstrap.sh --with-python-version=3.5
+> ./b2 --with=all -j4
+# Install to /usr/local
+> sudo ./b2 install
+# Clean
+> rm -rf ~/tmp/src/boost
 
-# Obtain the sources
+# Obtain the pybind11 sources
 > git clone https://github.com/pybind/pybind11.git
 # Set the PYBIND11_DIR  environment variable to point at the header directory
 > export PYBIND11_DIR <pybind11-root-directory>/include

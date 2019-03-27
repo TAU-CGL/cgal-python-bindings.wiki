@@ -41,13 +41,20 @@ Install **Python** via the standard `apt-get` installation procedure. Install **
 
 ```
 
-We have compared three different procedures to create Python bindings, namely:
+We have compared three different products to create Python bindings, namely:
 
 1. **Boost Python **
 2. **Pybind11**
 3. **Swig **
 
 In order to use **Boost Python** you need to install it. **Boost** is a dependency of **CGAL**. When you install CGAL, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python35`.
+
+Pybind11 is a header-only product.
+
+# Obtain the sources
+> git clone https://github.com/pybind/pybind11.git
+# Set the PYBIND11_DIR  environment variable to point at the header directory
+> export PYBIND11_DIR <pybind11-root-directory>/include
 
 ## Benchmarks
 

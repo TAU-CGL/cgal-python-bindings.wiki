@@ -51,10 +51,17 @@ In order to use **Boost Python** you need to install it. **Boost** is a dependen
 
 Pybind11 is a header-only product.
 
+```
+#!bash
+
+
 # Obtain the sources
 > git clone https://github.com/pybind/pybind11.git
 # Set the PYBIND11_DIR  environment variable to point at the header directory
 > export PYBIND11_DIR <pybind11-root-directory>/include
+```
+
+The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to build the **Pybind11** bindings.
 
 ## Benchmarks
 

@@ -7,7 +7,7 @@ In particular it contains source code for the bindings, examples, tests, and ben
 
 Naturally, you need to install **Python** and **CGAL** before attempting to use the bindings. 
 
-### Install **Python** & **Pip**
+### **Python** & **Pip**
 
 We use Python 3.
 

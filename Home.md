@@ -114,6 +114,7 @@ The following installs version 1.72 to /usr/local. While only the Boost librarie
 
 The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to build the **Pybind11** bindings.
 
+```
 #!bash
 
 # Obtain the pybind11 sources
@@ -123,12 +124,11 @@ The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to 
 
 ```
 
-## Benchmarks
-
 ## **CGAL** Bindings
 
 The **CGAL** library is huge. It consists of many function and class templates. It follows the generic programming paradigm, which implies that many decision the programmer has to take are resolved during compile time. Bindings occur at run time, and the C++ objects that are bound, must be known ahead. Specifically, they must be instances (instantiated types) of C++ function and class templates. This makes the set of potential objects to bind enormous. Our objective is to enable bindings, of a great portion of this set, concurrently in a convenient way. It is possible to generate, for example, a single library that realizes bindings for 2D arrangements and 2D triangulations. If several instances of the same template must be bound, several corresponding libraries must be generated. By default, the name of the generated library is `cgalpy.so`. However, the user can override the name with a string that indicates the instances bound. This is useful when more then one instance of the same template must be bound. Each execution of `cmake` followed by `make` generates a single library. The content of the library and its name are governed by flags provided to `cmake`.
 
 
+## Benchmarks
 
 ## Tests

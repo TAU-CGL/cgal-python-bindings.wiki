@@ -17,9 +17,9 @@ Naturally, you need to install **Python** and **CGAL** before attempting to use 
 
 ### **Python** & **Pip**
 
-We use Python 3.7.
+We use **Python** 3.7.
 
-#### Ubuntu 
+#### **Ubuntu**
 
 If Python 3.7 is the default version for you Ubuntu distribution, proceed to install **Python** via the standard `apt-get` installation procedure. Otherwise, jump to install **Python** from a PPA. 
 
@@ -74,7 +74,7 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 
 As aformentioned **Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python37`.
 
-#### Ubuntu 
+#### **Ubuntu** 
 
 Python bindings requires **Boost** version 1.71 or higher. If **Boost** 1.72 or higher is the default version of you Ubuntu distribution, proceed to install **Boost** via the standard `apt-get` installation procedure. Otherwise, jump to install **Boost** from sources.
 
@@ -123,6 +123,38 @@ The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to 
 > export PYBIND11_DIR <pybind11-root-directory>/include
 
 ```
+### **cmake**
+**cmake** is used to build **CGAL** and applications that depends on **CGAL**. The minimun required version is 3.7.
+
+#### **Ubuntu**
+
+If **cmake** 3.7 or higher is the default version of you Ubuntu distribution, proceed to install **cmake** via the standard `apt-get` installation procedure. Otherwise, jump to install **cmake** from sources.
+
+##### Install **cmake** via `apt-get`
+
+```
+#!bash
+
+# RUN apt-get install -y cmake
+
+```
+
+##### Install **cmake** from sources
+
+```
+#!bash
+
+> mkdir -p ~/tmp/src/cmake
+> cd ~/tmp/src
+# Download
+> curl -SL https://github.com/Kitware/CMake/releases/download/v3.13.2/cmake-3.13.2.tar.gz | tar -xzC cmake
+> cd ~/tmp/src/cmake/cmake/cmake-3.13.2
+# Build
+> ./configure
+> make install
+# Clean
+> rm -rf ~/tmp/src/cmake
+
 
 ## **CGAL** Bindings
 

@@ -170,6 +170,11 @@ The content of the library and its name are governed by flags provided to `cmake
 
 <pre>&mdash;</pre>
 
+<div>&#920</div>
+<code>&#920</code>
+<div>&#x2014;</div>
+<code>&#x2014;</code>
+
 
 | Name         | Default   | Descripotion |
 |--------------|-----------|--------------|

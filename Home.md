@@ -170,7 +170,7 @@ The content of the library and its name are governed by flags provided to `cmake
 |-------------------------------|---------|---------------|-------------|
 | `FIXED_LIBRARY_NAME`          | Boolean | `true`        | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
 | `KERNEL_NAME`                 | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
-| `ARR_2D_BINDING`              | Boolean | `false`       | Determines whether to generate bindings for a `Arrangement_2<GeometryTraits, DCEL>` |
+| `ARR_2D_BINDING`              | Boolean | `false`       | Determines whether to generate bindings for `Arrangement_2<GeometryTraits, DCEL>` |
 | `ARR_2D_DCEL_NAME`            | String  | `allExtended` | The DCEL of a 2D arrangement |
 | `ARR_2D_GEOMETRY_TRAITS_NAME` | String  | `segment`     | The geometry traits of a 2D arrangement |
 

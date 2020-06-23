@@ -155,6 +155,7 @@ If **cmake** 3.7 or higher is the default version of you Ubuntu distribution, pr
 # Clean
 > rm -rf ~/tmp/src/cmake
 
+```
 
 ## **CGAL** Bindings
 

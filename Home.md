@@ -1,7 +1,7 @@
 # About CGAL TAU Python Bindings
 
 This repository contains software for binding **CGAL** TAU components (written in C++) with **Python**.
-In particular it contains source code for the bindings, examples, tests, and benchmarks.
+it also contains examples, tests, and benchmarks.
 
 ## Installing
 
@@ -9,11 +9,15 @@ Naturally, you need to install **Python** and **CGAL** before attempting to use 
 
 ### **Python** & **Pip**
 
-We use Python 3.
+We use Python 3.7.
 
 #### Ubuntu 
 
-Install **Python** via the standard `apt-get` installation procedure. Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Install **Python** modules via **Pip**.
+If Python 3.7 is the default version for you Ubuntu distribution, proceed to install **Python** via the standard `apt-get` installation procedure. Otherwise, jump to install **Python** from a PPA. 
+
+##### Install via `apt-get`
+
+Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Install **Python** modules via **Pip**.
 
 
 ```

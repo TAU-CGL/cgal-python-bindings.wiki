@@ -166,12 +166,13 @@ The generated library is dynamically linked—it must be so. However, the librar
 The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`. In the following table this prefix is omitted.
 
 
-| Name                       | Type    | Default       | Description |
-|----------------------------|---------|---------------|-------------|
-| `FIXED_LIBRARY_NAME`       | Boolean | `true`        | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
-| `KERNEL_NAME`              | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
-| `ARR_DCEL_NAME`            | String  | `allExtended` | The DCEL of a 2D arrangement |
-| `ARR_GEOMETRY_TRAITS_NAME` | String  | `segment`     | The geometry traits of a 2D arrangement |
+| Name                          | Type    | Default       | Description |
+|-------------------------------|---------|---------------|-------------|
+| `FIXED_LIBRARY_NAME`          | Boolean | `true`        | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
+| `KERNEL_NAME`                 | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
+| `ARR_2D_BINDING`              | Boolean | `false`       | Determines whether to generate bindings for a `Arrangement_2` |
+| `ARR_2D_DCEL_NAME`            | String  | `allExtended` | The DCEL of a 2D arrangement |
+| `ARR_2D_GEOMETRY_TRAITS_NAME` | String  | `segment`     | The geometry traits of a 2D arrangement |
 
 ## Benchmarks
 

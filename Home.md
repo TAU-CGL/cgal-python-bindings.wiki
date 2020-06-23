@@ -166,9 +166,9 @@ The generated library is dynamically linked—it must be so. However, the librar
 The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`. In the following table this prefix is omitted.
 
 
-| Name         | Default   | Descripotion |
-|--------------|-----------|--------------|
-| LIBRARY_NAME | cgalpy.so | The name of the generated library |
+| Name               | Type    | Default | Descripotion |
+|--------------------|---------|---------|--------------|
+| FIXED_LIBRARY_NAME | Boolean | true    | Determines whether the library name is fixed cgalpy.so or set based on other selections |
 
 ## Benchmarks
 

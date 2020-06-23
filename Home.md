@@ -165,13 +165,12 @@ The generated library is dynamically linked—it must be so. However, the librar
 The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`.
 
 <table>
-  <tr>
-    <td>Name</td>
-    <td>Description</td>
-    <td>Default</td>
-  </tr>
+    <tr>
+        <td>Name</td>
+        <td>Description</td>
+        <td>Default</td>
+    </tr>
 </table>
-
 
 ## Benchmarks
 

@@ -1,7 +1,5 @@
 # About CGAL TAU Python Bindings 
 
-&copy;
-
 This repository contains software for binding **CGAL** TAU components (written in C++) with **Python**.
 It also contains examples, tests, and benchmarks.
 
@@ -162,11 +160,17 @@ If **cmake** 3.7 or higher is the default version of you Ubuntu distribution, pr
 
 The **CGAL** library is huge. It consists of many function and class templates. It follows the generic programming paradigm, which implies that many decisions the programmer has to take are resolved during compile time. Bindings occur at run time, and the C++ objects that are bound, must be known ahead. Specifically, they must be instances (instantiated types) of C++ function and class templates. This makes the set of potential objects to bind enormous. Our objective is to enable bindings, of a great portion of this set, concurrently in a convenient way. With our system it is possible to generate, for example, a single library that contains bindings for an instance of the 2D arrangement class template and instance of the 2D triangulation class template. If several instances of the same template must be bound, several corresponding libraries must be generated. By default, the name of the generated library is `cgalpy.so`. However, the user can override the name with a meaningful string that indicates the instances bound. This is useful when more then one instance of the same template must be bound. Each execution of `cmake` followed by `make` generates a single library.
 
-The generated library is dynamically linked  it must be so. However, the library itself can be linked dynamically or statically. If you intend to generate and use just a single library that contains the bindings, you have the freedom to choose between generating a library compiled of static libraries or dynamic libraries. However, if you intend to generate and use several libraries in a single **Python** module, it is recommended that you use libraries linked with dynamic libraries. (Otherwise, different generated libraries might be linked with conflicting static libraries.)
+The generated library is dynamically linked—it must be so. However, the library itself can be linked dynamically or statically. If you intend to generate and use just a single library that contains the bindings, you have the freedom to choose between generating a library compiled of static libraries or dynamic libraries. However, if you intend to generate and use several libraries in a single **Python** module, it is recommended that you use libraries linked with dynamic libraries. (Otherwise, different generated libraries might be linked with conflicting static libraries.)
 
-The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future.
+The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`.
 
-
+<table>
+  <tr>
+    <td>Name</td>
+    <td>Description</td>
+    <td>Default</td>
+  </tr>
+</table>
 
 
 ## Benchmarks

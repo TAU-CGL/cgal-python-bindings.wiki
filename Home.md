@@ -1,4 +1,6 @@
-# About CGAL TAU Python Bindings &copy;
+# About CGAL TAU Python Bindings 
+
+&copy;
 
 This repository contains software for binding **CGAL** TAU components (written in C++) with **Python**.
 It also contains examples, tests, and benchmarks.

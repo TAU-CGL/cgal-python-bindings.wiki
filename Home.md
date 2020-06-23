@@ -1,7 +1,15 @@
 # About CGAL TAU Python Bindings
 
 This repository contains software for binding **CGAL** TAU components (written in C++) with **Python**.
-it also contains examples, tests, and benchmarks.
+It also contains examples, tests, and benchmarks.
+
+We have compared three different products to create Python bindings, namely:
+
+1. **Boost Python**
+2. **Pybind11**
+3. **Swig **
+
+We have concluded that **Boost Python ** has an advantage over its rivals. First, **CGAL** depends on **Boost**, so the latter is already a requirement. *Swig ** uses a proprietary dedicated language to describe the bindings. It supports bindings to many scripting languages. However, this profusion is not an advantage for us, as we are only interested in **Python**. **Pybind11** and **Boost Python ** use C++ generic programming to describe the bindings. They have the same interface. While **Pybind11** exploits more generic-programming features, it is less efficient space and time wise. **Pybind11** is headers only, and does not depend on anything, while **Boost Python** depends on, well, **Boost**. However, *CGAL** already depends on **Boost**; thus, this dependency cannot be lifted.
 
 ## Installing
 
@@ -46,6 +54,9 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 
 ##### Install **Python** 3.7 via PPA
 
+```
+#!bash
+
 > add-apt-repository ppa:deadsnakes/ppa
 > apt-get update
 > apt-get install -y python3.7 python3.7-dev
@@ -57,21 +68,28 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > pip3.7 install --user pytest
 > pip3.7 install --user pybind11
 
-### Binding Products
+```
 
-We have compared three different products to create Python bindings, namely:
+### **Boost**
 
-1. **Boost Python **
-2. **Pybind11**
-3. **Swig **
-
-In order to use **Boost Python** you need to install it. **Boost** is a dependency of **CGAL**. When you install CGAL, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python35`.
-
-Pybind11 is a header-only product.
+As aformentioned **Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python37`.
 
 #### Ubuntu 
 
-Python bindings require Boost version 1.64 or higher. This version does not come by default with Ubuntu 16.04, so you need to install it from sources. The following installs version 6.8 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
+Python bindings requires **Boost** version 1.71 or higher. If **Boost** 1.72 or higher is the default version of you Ubuntu distribution, proceed to install **Boost** via the standard `apt-get` installation procedure. Otherwise, jump to install **Boost** from sources.
+
+##### Install **Boost** via `apt-get`
+
+```
+#!bash
+
+> sudo apt-get install libboost-all-dev
+
+```
+
+##### Install **Boost** From Sources
+
+The following installs version 1.72 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
 
 ```
 #!bash
@@ -79,25 +97,38 @@ Python bindings require Boost version 1.64 or higher. This version does not come
 # Install Boost
 > mkdir -p ~/tmp/src/boost
 > cd ~/tmp/src
-> curl -SL boost_1_68_0.tar.gz https://sourceforge.net/projects/boost/files/boost/1.68.0/boost_1_68_0.tar.gz | tar -xzC boost
-> cd ~/tmp/src/boost/boost_1_68_0
-> ./bootstrap.sh --with-python-version=3.5
+> curl -SL boost_1_72_0.tar.gz https://sourceforge.net/projects/boost/files/boost/1.72.0/boost_1_72_0.tar.gz | tar -xzC boost
+> cd ~/tmp/src/boost/boost_1_72_0
+> ./bootstrap.sh --with-python=python3.7 --with-python-version=3.7
 > ./b2 --with=all -j4
 # Install to /usr/local
 > sudo ./b2 install
 # Clean
 > rm -rf ~/tmp/src/boost
 
+```
+
+### **Pybind11**
+
+**Pybind11** is used only by the benchmark to compare the performance of the various binding methods. It is not needed if you are only interested in the **CGAL** bindings themselves. **Pybind11** is a header-only product.
+
+The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to build the **Pybind11** bindings.
+
+#!bash
+
 # Obtain the pybind11 sources
 > git clone https://github.com/pybind/pybind11.git
 # Set the PYBIND11_DIR  environment variable to point at the header directory
 > export PYBIND11_DIR <pybind11-root-directory>/include
-```
 
-The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to build the **Pybind11** bindings.
+```
 
 ## Benchmarks
 
-## Bindings
+## **CGAL** Bindings
+
+The **CGAL** library is huge. It consists of many function and class templates. It follows the generic programming paradigm, which implies that many decision the programmer has to take are resolved during compile time. Bindings occur at run time, and the C++ objects that are bound, must be known ahead. Specifically, they must be instances (instantiated types) of C++ function and class templates. This makes the set of potential objects to bind enormous. Our objective is to enable bindings, of a great portion of this set, concurrently in a convenient way. It is possible to generate, for example, a single library that realizes bindings for 2D arrangements and 2D triangulations. If several instances of the same template must be bound, several corresponding libraries must be generated. By default, the name of the generated library is `cgalpy.so`. However, the user can override the name with a string that indicates the instances bound. This is useful when more then one instance of the same template must be bound. Each execution of `cmake` followed by `make` generates a single library. The content of the library and its name are governed by flags provided to `cmake`.
+
+
 
 ## Tests

@@ -15,7 +15,7 @@ We use Python 3.7.
 
 If Python 3.7 is the default version for you Ubuntu distribution, proceed to install **Python** via the standard `apt-get` installation procedure. Otherwise, jump to install **Python** from a PPA. 
 
-##### Install via `apt-get`
+##### Install **Python** via `apt-get`
 
 Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Install **Python** modules via **Pip**.
 
@@ -24,11 +24,10 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 #!bash
 
 # Install Python 3
-> sudo apt-get install python3
+> sudo apt-get install -y python3 python3-dev
 # Verify
 > python3 --version
 # Set up your system to build binary Python packages
-> sudo apt-get install -y python3-dev
 # Install Pip
 > curl -LO https://bootstrap.pypa.io/get-pip.py
 > python3 get-pip.py --user
@@ -44,6 +43,19 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > pip3 install --user pybind11
 
 ```
+
+##### Install **Python** 3.7 via PPA
+
+> add-apt-repository ppa:deadsnakes/ppa
+> apt-get update
+> apt-get install -y python3.7 python3.7-dev
+> curl -LO https://bootstrap.pypa.io/get-pip.py
+> python3.7 get-pip.py
+> pip3.7 install -U pip
+> pip3.7 install --user numpy
+> pip3.7 install --user pipenv
+> pip3.7 install --user pytest
+> pip3.7 install --user pybind11
 
 ### Binding Products
 

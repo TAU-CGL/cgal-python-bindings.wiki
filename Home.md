@@ -179,7 +179,6 @@ General arguments
 
 2D Arrangement Arguments
 
-|------------------------------|---------|---------------|-------------|
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `ARR_2_DCEL_NAME`            | String  | `allExtended` | The DCEL of a 2D arrangement |
@@ -188,7 +187,6 @@ General arguments
 
 3D Triangulation Arguments
 
-|------------------------------|---------|---------------|-------------|
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `TRI_3_VERTEX_BASE_NAME`     | String  |               | `alphaShape` |
@@ -197,7 +195,6 @@ General arguments
 
 3D Alpha Shape Arguments
 
-|------------------------------|---------|---------------|-------------|
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `EXACT_COMPARISON`           | Boolean |               | Determines  |

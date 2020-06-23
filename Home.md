@@ -175,6 +175,10 @@ The content of the library and its name are governed by flags provided to `cmake
 <div>&#x2014;</div>
 <code>&#x2014;</code>
 
+<pre><code>Greek letters &Theta; &Pi; and &alpha;
+in a code block
+</code></pre>
+
 
 | Name         | Default   | Descripotion |
 |--------------|-----------|--------------|

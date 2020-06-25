@@ -167,15 +167,31 @@ The content of the library and its name are governed by flags provided to `cmake
 
 General arguments
 
+| Name                              | Type    | Default | Description |
+|-----------------------------------|---------|---------|-------------|
+| `USE_SHARED_LIBS`                 | Boolean | `true`  | Determines whether to compile shared libraries |
+| `BUILD_SHARED_LIBS`               | Boolean | `true`  | Determines whether to generate shared libraries |
+| `FIXED_LIBRARY_NAME`              | Boolean | `true`  | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
+
+Binding selection
+| Name                              | Type    | Default | Description |
+|-----------------------------------|---------|---------|-------------|
+| `ARRANGEMENT_2_BINDING`           | Boolean | `false` | Determines whether to generate bindings for 2D arrangement instances |
+| `ALPHA_SHAPE_3_BINDING`           | Boolean | `false` | Determines whether to generate bindings for 3D Alpha shape instances |
+| `BOOLEAN_SET_OPERATIONS_2_BINDING`| Boolean | `false` | Determines whether to generate bindings for 2D Boolean set operation instances |
+| `BOUNDING_VOLUMES_BINDINGS`       | Boolean | `false` | Determines whether to generate bindings for bounding volume instances |
+| `CONVEX_HULL_2_BINDINGS`          | Boolean | `false` | Determines whether to generate bindings for 2D convex hull instances |
+| `CONVEX_HULL_3_BINDINGS`          | Boolean | `false` | Determines whether to generate bindings for 3D convex hull instances |
+| `POLYGON_2_BINDINGS`              | Boolean | `false` | Determines whether to generate bindings for 2D polygon instances |
+| `POLYGON_PARTITIONING_BINDINGS`   | Boolean | `false` | Determines whether to generate bindings for 2D polygon partitioning instances |
+|`MINKOWSKI_SUM_2_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 2D Minkowski sum instances |
+| `SPATIAL_SEARCHING_BINDINGS`      | Boolean | `false` | Determines whether to generate bindings for spatial searching instances |
+| `TRIANGULATION_2_BINDING`         | Boolean | `false` | Determines whether to generate bindings for `Triangulation_2<Traits, DS>` |
+| `TRIANGULATION_3_BINDING`         | Boolean | `false` | Determines whether to generate bindings for `Triangulation_3<Traits, DS>` |
+
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
-| `FIXED_LIBRARY_NAME`         | Boolean | `true`        | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
-| `KERNEL_NAME`                | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
-| `ARRANGEMENT_2_BINDING`      | Boolean | `false`       | Determines whether to generate bindings for `Arrangement_2<GeometryTraits, DCEL>` |
-| `TRIANGULATION_2_BINDING`    | Boolean | `false`       | Determines whether to generate bindings for `Triangulation_2<Traits, DS>` |
-| `TRIANGULATION_3_BINDING`    | Boolean | `false`       | Determines whether to generate bindings for `Triangulation_3<Traits, DS>` |
-| `ALPHA_SHAPE_3_BINDING`      | Boolean | `false`       | Determines whether to generate bindings for `Alpha_shape_3<Dt, ExactAlphaComparisonTag>` |
-
+| `KERNEL_NAME`                     | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
 
 2D Arrangement Arguments
 

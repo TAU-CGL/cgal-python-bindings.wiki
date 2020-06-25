@@ -174,6 +174,7 @@ General arguments
 | `FIXED_LIBRARY_NAME`              | Boolean | `true`  | Determines whether the library name is fixed 'cgalpy.so' or set based on other selections |
 
 Binding selection
+
 | Name                              | Type    | Default | Description |
 |-----------------------------------|---------|---------|-------------|
 | `ARRANGEMENT_2_BINDING`           | Boolean | `false` | Determines whether to generate bindings for 2D arrangement instances |

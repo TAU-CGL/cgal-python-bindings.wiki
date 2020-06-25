@@ -206,9 +206,9 @@ Binding selection
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
-| `TRI_3_NAME`                 | String  |               | `delaunay` |
-| `TRI_3_VERTEX_BASE_NAME`     | String  |               | `alphaShape` |
-| `TRI_3_CELL_BASE_NAME`       | String  |               | `alphaShape` |
+| `TRI_3_NAME`                 | String  | `regular`     | Options are: `plain`, `regular`, `delaunay`, or `periodic3Delaunay` |
+| `TRI_3_VERTEX_BASE_NAME`     | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
+| `TRI_3_CELL_BASE_NAME`       | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
 
 3D Alpha Shape Arguments
 

@@ -163,7 +163,7 @@ The **CGAL** library is huge. It consists of many function and class templates. 
 
 The generated library is dynamically linked—it must be so. However, the library itself can be compiled of either static or dynamic (dependent) libraries. If you intend to generate and use just a single library that contains the bindings, you have the freedom to choose between generating a library compiled of static libraries or dynamic libraries. However, if you intend to generate and use several libraries in a single **Python** module, it is recommended that you use libraries compiled of dynamic libraries. (Otherwise, different generated libraries might be compiled of conflicting static libraries.) The `cmake` flag  `CGALPY_USE_SHARED_LIBS` indicates whether the generated library is compiled of static or dynamic libraries; it is `true` by default.
 
-The content of the library and its name are governed by flags provided to `cmake`. There number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`. In the following tables this prefix is omitted.
+The content of the library and its name are governed by flags provided to `cmake`. The number of flags is already large, and it is expected to grow in the future. All flags have the prefix `CGALPY_`. In the following tables this prefix is omitted.
 
 General arguments
 

@@ -224,7 +224,7 @@ Spatial Searching Arguments
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
-| `SPATIAL_SEARCHING_DIMENSION`| String  | `2`       | The dimension of spatial searching related classes |
+| `SPATIAL_SEARCHING_DIMENSION`| Integer  | `2`       | The dimension of spatial searching related classes |
 
 ## Benchmarks
 

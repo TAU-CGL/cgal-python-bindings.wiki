@@ -9,7 +9,7 @@ We have compared three different products to create Python bindings, namely:
 2. **Pybind11**
 3. **Swig**
 
-We have concluded that **Boost Python** has an advantage over its rivals. First, **CGAL** depends on **Boost**, so the latter is already a requirement. **Swig** uses a proprietary dedicated language to describe the bindings. It supports bindings to many scripting languages. However, this profusion is not an advantage for us, as we are only interested in **Python**. **Pybind11** and **Boost Python** use C++ generic programming to describe the bindings. They have the same interface. While **Pybind11** exploits more generic-programming features, it is less efficient space and time wise. **Pybind11** is headers only, and does not depend on anything, while **Boost Python** depends on, well, **Boost**. However, *CGAL** already depends on **Boost**; thus, this dependency cannot be lifted.
+We have concluded that **Boost Python** has an advantage over its rivals. **Swig** uses a proprietary dedicated language to describe the bindings. It supports bindings to many scripting languages. However, this profusion is not an advantage for us, as we are only interested in **Python**. **Pybind11** and **Boost Python** use C++ generic programming to describe the bindings. They have the same interface. While **Pybind11** exploits more generic-programming features, it is less efficient space and time wise. **Pybind11** is headers only, and does not depend on anything, while **Boost Python** depends on, well, **Boost**. However, *CGAL** already depends on **Boost**; thus, this dependency cannot be lifted.
 
 ## Installing
 
@@ -21,7 +21,7 @@ We use **Python** 3.7.
 
 #### **Ubuntu**
 
-If Python 3.7 is the default version for you Ubuntu distribution, proceed to install **Python** via the standard `apt-get` installation procedure. Otherwise, jump to install **Python** from a PPA. 
+If Python 3.7 is the default version for your Ubuntu distribution, proceed to install **Python** via the standard `apt-get` installation procedure. Otherwise, jump to install **Python** from a PPA. 
 
 ##### Install **Python** via `apt-get`
 
@@ -72,11 +72,11 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 
 ### **Boost**
 
-As aformentioned **Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python37`.
+As aforementioned **Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python37`.
 
 #### **Ubuntu** 
 
-Python bindings requires **Boost** version 1.71 or higher. If **Boost** 1.72 or higher is the default version of you Ubuntu distribution, proceed to install **Boost** via the standard `apt-get` installation procedure. Otherwise, jump to install **Boost** from sources.
+Python bindings requires **Boost** version 1.72 or higher. If **Boost** 1.72 or higher is the default version of you Ubuntu distribution, proceed to install **Boost** via the standard `apt-get` installation procedure. Otherwise, jump to install **Boost** from sources.
 
 ##### Install **Boost** via `apt-get`
 

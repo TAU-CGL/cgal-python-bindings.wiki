@@ -220,6 +220,12 @@ Binding selection
 | `ALPHA_SHAPE_3`              | String  | `plain`       | The Alpha shape type, either `plain` or `fixed` |
 | `EXACT_COMPARISON`           | Boolean | `true`        | Determines whether to apply exact comparisons |
 
+Spatial Searching Arguments
+
+| Name                         | Type    | Default       | Description |
+|------------------------------|---------|---------------|-------------|
+| `SPATIAL_SEARCHING_DIMENSION`| String  | `2`       | The dimension of spatial searching related classes |
+
 ## Benchmarks
 
 ## Tests

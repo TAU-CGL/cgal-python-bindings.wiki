@@ -218,7 +218,7 @@ Binding selection
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `ALPHA_SHAPE_3`              | String  | `plain`       | The Alpha shape type, either `plain` or `fixed` |
-| `EXACT_COMPARISON`           | Boolean | `true`        | Determines whether to apply exact comparisons |
+| `AS_3_EXACT_COMPARISON`      | Boolean | `true`        | Determines whether to apply exact comparisons |
 
 Spatial Searching Arguments
 

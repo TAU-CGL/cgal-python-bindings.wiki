@@ -209,9 +209,9 @@ Binding selection
 | `TRI3_NAME`                  | String  | `regular`     | The 3D triangulation type; options are: `plain`, `regular`, `delaunay`, or `periodic3Delaunay` |
 | `TRI3_VERTEX_BASE_NAME`      | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
 | `TRI3_CELL_BASE_NAME`        | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
-| `TRI3_TRAITS_NAME            | String  | `kernel`      | The geometry traits of a 2D triangulation, either `kernel` or `periodic3Delaunay` |
-| `TRI3_CONCURRENCY_NAME       | String  | `sequential`  | The concurrency method, either `sequential` or `parallel` |
-| `TRI3_LOCATION_POLICY_NAME   | String  | `compact`     | The location policy, either `fast` or `compact` |
+| `TRI3_TRAITS_NAME`           | String  | `kernel`      | The geometry traits of a 2D triangulation, either `kernel` or `periodic3Delaunay` |
+| `TRI3_CONCURRENCY_NAME`      | String  | `sequential`  | The concurrency method, either `sequential` or `parallel` |
+| `TRI3_LOCATION_POLICY_NAME`  | String  | `compact`     | The location policy, either `fast` or `compact` |
 
 3D Alpha Shape Arguments
 

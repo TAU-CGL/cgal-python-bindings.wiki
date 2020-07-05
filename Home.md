@@ -206,7 +206,7 @@ Binding selection
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
-| `TRI3_NAME`                  | String  | `regular`     | Options are: `plain`, `regular`, `delaunay`, or `periodic3Delaunay` |
+| `TRI3_TYPE`                  | String  | `regular`     | The 3D triangulation type; options are: `plain`, `regular`, `delaunay`, or `periodic3Delaunay` |
 | `TRI3_VERTEX_BASE_NAME`      | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
 | `TRI3_CELL_BASE_NAME`        | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
 | `TRI3_TRAITS`                | String  | `kernel`      | The geometry traits of a 2D triangulation, either `kernel` or `periodic3Delaunay` |

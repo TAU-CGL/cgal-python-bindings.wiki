@@ -198,9 +198,9 @@ Binding selection
 
 | Name                            | Type    | Default       | Description |
 |---------------------------------|---------|---------------|-------------|
-| `ARR_2_GEOMETRY_TRAITS_NAME`    | String  | `segment`     | The geometry traits of a 2D arrangement. Options are: `linear`, `segment`, `nonCachingSegment`, `conic`, `algebraic`, or `circleSegment` |
-| `ARR_2_DCEL_NAME`               | String  | `allExtended` | The DCEL of a 2D arrangement. Options are: `plain`, `faceExtended`, `halfedgeExtended`, `vertexExtended`, `allExtended` |
-| `ARR_2_POINT_LOCATION_BINDINGS` | Boolean | `true`        | Determines whether to generate bindings for point location and vertical ray shoot queries |
+| `ARR2_GEOMETRY_TRAITS_NAME`     | String  | `segment`     | The geometry traits of a 2D arrangement. Options are: `linear`, `segment`, `nonCachingSegment`, `conic`, `algebraic`, or `circleSegment` |
+| `ARR2_DCEL_NAME`                | String  | `allExtended` | The DCEL of a 2D arrangement. Options are: `plain`, `faceExtended`, `halfedgeExtended`, `vertexExtended`, `allExtended` |
+| `ARR2_POINT_LOCATION_BINDINGS`  | Boolean | `true`        | Determines whether to generate bindings for point location and vertical ray shoot queries |
 
 3D Triangulation Arguments
 

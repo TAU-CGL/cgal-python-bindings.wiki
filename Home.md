@@ -192,7 +192,7 @@ Binding selection
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
-| `KERNEL_NAME`                | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
+| `KERNEL_TYPE`                | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
 
 2D Arrangement Arguments
 

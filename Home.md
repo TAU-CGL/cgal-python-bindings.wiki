@@ -175,20 +175,20 @@ General arguments
 
 Binding selection
 
-| Name                              | Type    | Default | Description |
-|-----------------------------------|---------|---------|-------------|
-| `ARRANGEMENT_2_BINDING`           | Boolean | `false` | Determines whether to generate bindings for 2D arrangement instances |
-| `ALPHA_SHAPE_3_BINDING`           | Boolean | `false` | Determines whether to generate bindings for 3D Alpha shape instances |
-| `BOOLEAN_SET_OPERATIONS_2_BINDING`| Boolean | `false` | Determines whether to generate bindings for 2D Boolean set operation instances |
-| `BOUNDING_VOLUMES_BINDINGS`       | Boolean | `false` | Determines whether to generate bindings for bounding volume instances |
-| `CONVEX_HULL_2_BINDINGS`          | Boolean | `false` | Determines whether to generate bindings for 2D convex hull instances |
-| `CONVEX_HULL_3_BINDINGS`          | Boolean | `false` | Determines whether to generate bindings for 3D convex hull instances |
-| `POLYGON_2_BINDINGS`              | Boolean | `false` | Determines whether to generate bindings for 2D polygon instances |
-| `POLYGON_PARTITIONING_BINDINGS`   | Boolean | `false` | Determines whether to generate bindings for 2D polygon partitioning instances |
-|`MINKOWSKI_SUM_2_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 2D Minkowski sum instances |
-| `SPATIAL_SEARCHING_BINDINGS`      | Boolean | `false` | Determines whether to generate bindings for spatial searching instances |
-| `TRIANGULATION_2_BINDING`         | Boolean | `false` | Determines whether to generate bindings for 2D triangulation instances |
-| `TRIANGULATION_3_BINDING`         | Boolean | `false` | Determines whether to generate bindings for 3D triangulation instances |
+| Name                               | Type    | Default | Description |
+|------------------------------------|---------|---------|-------------|
+| `ARRANGEMENT_2_BINDINGS`           | Boolean | `false` | Determines whether to generate bindings for 2D arrangement instances |
+| `ALPHA_SHAPE_3_BINDINGS`           | Boolean | `false` | Determines whether to generate bindings for 3D Alpha shape instances |
+| `BOOLEAN_SET_OPERATIONS_2_BINDINGS`| Boolean | `false` | Determines whether to generate bindings for 2D Boolean set operation instances |
+| `BOUNDING_VOLUMES_BINDINGS`        | Boolean | `false` | Determines whether to generate bindings for bounding volume instances |
+| `CONVEX_HULL_2_BINDINGS`           | Boolean | `false` | Determines whether to generate bindings for 2D convex hull instances |
+| `CONVEX_HULL_3_BINDINGS`           | Boolean | `false` | Determines whether to generate bindings for 3D convex hull instances |
+| `POLYGON_2_BINDINGS`               | Boolean | `false` | Determines whether to generate bindings for 2D polygon instances |
+| `POLYGON_PARTITIONING_BINDINGS`    | Boolean | `false` | Determines whether to generate bindings for 2D polygon partitioning instances |
+|`MINKOWSKI_SUM_2_BINDINGS`          | Boolean | `false` | Determines whether to generate bindings for 2D Minkowski sum instances |
+| `SPATIAL_SEARCHING_BINDINGS`       | Boolean | `false` | Determines whether to generate bindings for spatial searching instances |
+| `TRIANGULATION_2_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 2D triangulation instances |
+| `TRIANGULATION_3_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 3D triangulation instances |
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|

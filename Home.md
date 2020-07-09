@@ -190,9 +190,12 @@ Binding selection
 | `TRIANGULATION_2_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 2D triangulation instances |
 | `TRIANGULATION_3_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 3D triangulation instances |
 
-| Name                         | Type    | Default       | Description |
-|------------------------------|---------|---------------|-------------|
-| `KERNEL_NAME`                | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
+Kernel Arguments
+
+| Name                           | Type    | Default       | Description |
+|--------------------------------|---------|---------------|-------------|
+| `KERNEL_NAME`                  | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
+| `KERNEL_INTERSECTION_BINDINGS` | Boolean | `true`        | Determines whether to generate bindings for intersections |
 
 2D Arrangement Arguments
 

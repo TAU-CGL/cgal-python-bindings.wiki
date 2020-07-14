@@ -241,7 +241,7 @@ Kernel Arguments
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `AS3_NAME`                   | String  | `plain`       | The 3D Alpha shape type, either `plain` or `fixed` |
-| `AS3_EXACT_COMPARISON`       | Boolean | `true`        | Determines whether to apply exact comparisons |
+| `AS3_EXACT_COMPARISON`       | Boolean | `false`       | Determines whether to apply exact comparisons |
 
 Spatial Searching Arguments
 

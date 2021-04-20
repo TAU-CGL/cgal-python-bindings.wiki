@@ -171,7 +171,7 @@ As mentioned above, the `cmake` flag `CGALPY_FIXED_LIBRARY_NAME` determines whet
 |-----------------------------------|---------------------------|------------|
 | 2D and 3D Kernel                  | `KERNEL`                  | `KER`      |
 | 2D Arrangements on Surfaces       | `ARRANGEMENT_2`           | `ARR2`     |
-| 3D Alpha shapes`                  | `ALPHA_SHAPE_3`           | `AS2`      |
+| 3D Alpha shapes                   | `ALPHA_SHAPE_3`           | `AS2`      |
 | 2D Regularized Boolean operations | `BOOLEAN_SET_OPERATIONS_2`| `BSO2`     |
 | Bounding Volumes                  | `BOUNDING_VOLUMES`        | `BV`       |
 | 2D Convex hulls                   | `CONVEX_HULL_2`           | `CH2`      |

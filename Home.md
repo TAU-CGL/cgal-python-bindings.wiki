@@ -237,16 +237,40 @@ Kernel name options
 | `filteredSimpleCartesianDouble`   | `NT = double` <br /> `Filtered_kernel<Simple_cartesian<NT>>` |
 | `filteredSimpleCartesianLazyGmpq` | `NT = Lazy_exact_nt<Gmpq>` <br /> `Filtered_kernel<Simple_cartesian<NT>>` |
 
+
 dD Geometry Kernel module flags
 
+| Name                      | Type    | Default   | Description                                  |
+|---------------------------|---------|-----------|----------------------------------------------|
+| `KERNEL_D_NAME`           | String  | `epicd`   | The kernel type used                         |
+| `KERNEL_D_DIMENSION_TAG ` | String  | `dynamic` | Determines whether the dimension is dynamic  |
+| `KERNEL_D_DIMENSION`      | Integer | `2`       | The dimension of the ambient Euclidean space |
 
+*d*-dimensional Kernel name options
+
+| `KERNEL_D_NAME`      | Predefined Type                    |
+|----------------------|------------------------------------|
+| `epicd`              | `Epick_d<DimensionTag>`            |
+| `epecd`              | `Epeck_d<DimensionTag>`            |
+| `cartesiandDouble`   | `Cartesian_d<double>`              |
+| `cartesiandLazyGmpq` | `Cartesian_d<Lazy_exact_nt<Gmpq>>` |
+
+
+*d*-dimensional Kernel dimension tag options
+
+| `KERNEL_D_DIMENSION_TAG` | `Predefined Type`       |
+|--------------------------|-------------------------|
+| `static`                 | `Dimension_tag<d>`      |
+| `dynamic`                | `Dynamic_dimension_tag` |
 
 2D Arrangement module flags
 
 | Name                            | Type    | Default       | Description |
 |---------------------------------|---------|---------------|-------------|
 | `ARR2_GEOMETRY_TRAITS_NAME`     | String  | `segment`     | The geometry traits of a 2D arrangement. Options are: `linear`, `segment`, `nonCachingSegment`, `conic`, `algebraic`, or `circleSegment` |
-| `ARR2_DCEL_NAME`                | String  | `allExtended` | The DCEL of a 2D arrangement. Options are: `plain`, `faceExtended`, `halfedgeExtended`, `vertexExtended`, `allExtended` |
+| `AOS2_EXTEND_VERTEX`            | Boolean | `false`       | Determines whether to extend the vertex type
+| `AOS2_EXTEND_HALFEDGE`          | Boolean | `false`       | Determines whether to extend the halfedge type
+| `AOS2_EXTEND_FACE`              | Boolean | `false`       | Determines whether to extend the face type
 | `ARR2_POINT_LOCATION_BINDINGS`  | Boolean | `true`        | Determines whether to generate bindings for point location and vertical ray shoot queries |
 
 3D Triangulation Arguments

@@ -172,7 +172,7 @@ As mentioned above, the `cmake` flag `CGALPY_FIXED_LIBRARY_NAME` determines whet
 | Module                            | Name                      | Short Name |
 |-----------------------------------|---------------------------|------------|
 | 2D and 3D Kernel                  | `KERNEL`                  | `KER`      |
-| dD Geometry Kernel                | `KERNEL_D`                | `KERD      |
+| dD Geometry Kernel                | `KERNEL_D`                | `KERD`     |
 | 2D Arrangements on Surfaces       | `ARRANGEMENT_2`           | `ARR2`     |
 | 2D Alpha shapes                   | `ALPHA_SHAPE_2`           | `AS2`      |
 | 3D Alpha shapes                   | `ALPHA_SHAPE_3`           | `AS3`      |
@@ -223,7 +223,7 @@ Kernel module flags
 
 | Name                           | Type    | Default       | Description |
 |--------------------------------|---------|---------------|-------------|
-| `KERNEL_NAME`                  | String  | `epic`        | The kernel used, either `epic`, `epec`, or `epecws` |
+| `KERNEL_NAME`                  | String  | `epic`        | The kernel used, e.g., `epic`, `epec`, or `epecws` |
 | `KERNEL_INTERSECTION_BINDINGS` | Boolean | `true`        | Determines whether to generate bindings for intersections |
 
 
@@ -235,9 +235,9 @@ Kernel name options
 | `epec`        | `Exact_predicates_exact_constructions_kernel`                |
 | `epecws`      | `Exact_predicates_exact_constructions_kernel_with_sqrt`      |
 | `filteredSimpleCartesianDouble`   | `NT = double`                            |
-|                                   | `Filtered_kernel <Simple_cartesian<NT>>` |
+| ^^                                | `Filtered_kernel <Simple_cartesian<NT>>` |
 | `filteredSimpleCartesianLazyGmpq` | `NT = Lazy_exact_nt<Gmpq>`               |
-|                                   | `Filtered_kernel <Simple_cartesian<NT>>` |
+| ^^                                | `Filtered_kernel <Simple_cartesian<NT>>` |
 
 dD Geometry Kernel module flags
 

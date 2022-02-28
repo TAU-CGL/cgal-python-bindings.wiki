@@ -234,10 +234,8 @@ Kernel name options
 | `epic`        | `Exact_predicates_inexact_constructions_kernel`              |
 | `epec`        | `Exact_predicates_exact_constructions_kernel`                |
 | `epecws`      | `Exact_predicates_exact_constructions_kernel_with_sqrt`      |
-| `filteredSimpleCartesianDouble`   | `NT = double`                            |
-| ^^                                | `Filtered_kernel <Simple_cartesian<NT>>` |
-| `filteredSimpleCartesianLazyGmpq` | `NT = Lazy_exact_nt<Gmpq>`               |
-| ^^                                | `Filtered_kernel <Simple_cartesian<NT>>` |
+| `filteredSimpleCartesianDouble`   | `NT = double` <br /> `Filtered_kernel<Simple_cartesian<NT>>` |
+| `filteredSimpleCartesianLazyGmpq` | `NT = Lazy_exact_nt<Gmpq>` <br /> `Filtered_kernel<Simple_cartesian<NT>>` |
 
 dD Geometry Kernel module flags
 

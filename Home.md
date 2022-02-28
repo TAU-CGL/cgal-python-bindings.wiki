@@ -273,23 +273,101 @@ dD Geometry Kernel module flags
 | `AOS2_EXTEND_FACE`              | Boolean | `false`       | Determines whether to extend the face type
 | `ARR2_POINT_LOCATION_BINDINGS`  | Boolean | `true`        | Determines whether to generate bindings for point location and vertical ray shoot queries |
 
-3D Triangulation Arguments
+
+2D arrangement geometry traits options
+
+| `AOS2_GEOMETRY_TRAITS_NAME` | Type                                                   |
+|-----------------------------|--------------------------------------------------------|
+| `nonCachingSegment`         | `Arr_non_caching_segment_basic_traits_2<Kernel>`       |
+| `segment`                   | `Arr_segment_traits_2<Kernel>`                         |
+| `linear`                    | `Arr_linear_traits_2<Kernel>`                          |
+| `conic`                     | `Arr_conic_traits_2<RatKernel , AlgKernel , NtTraits>` |
+| `circleSegment`             | `Arr_circle_segment_traits_2<Kernel>`                  |
+| `algebraic`                 | `Arr_algebraic_segment_traits_2<Coefficient>`          |
+
+
+2D Triangulations module flags
+
+| Name                         | Type    | Default | Description                                    |
+|------------------------------|---------|---------|------------------------------------------------|
+| `TRI2_NAME`                  | String  | `plain` | The 2D triangulation type                      |
+| `TRI2_VERTEX_WITH_INFO`      | Boolean | `false` | Determines whether the vertex type is extended |
+| `TRI2_FACE_WITH_INFO`        | Boolean | `false` | Determines whether the face type is extended   |
+| `TRI2_INTERSECTION_TAG_NAME` | String  | `ncirc` | The intersection tag                           |
+| `TRI2_HIERARCHY`             | Boolean | `false` | Determines whether to generate the binding for
+a hierarchy triangulation |
+
+
+2D triangulation name options
+
+| `TRI2_NAME`           | Type                                                       |
+|-----------------------|------------------------------------------------------------|
+| `plain`               | Triangulation_2<Traits , Tds>`                             |
+| `regular`             | Regular_triangulation_2<Traits , Tds>`                     |
+| `delaunay`            | Delaunay_triangulation_2<Traits , Tds>`                    |
+| `constrained`         | Constrained_triangulation_2<Traits , Tds , Itag>`          |
+| `constrainedDelaunay` | Constrained_Delaunay_triangulation_2<Traits , Tds , Itag>` |
+| `periodicPlain`       | Periodic_2_triangulation_2<Traits , Tds>`                  |
+| `periodicDelaunay`    | Periodic_2_Delaunay_triangulation_2<Traits , Tds>`         |
+
+
+2D Alpha Shapes module flags
+
+| Name                   | Type    | Default | Description                                   |
+|------------------------|---------|---------|-----------------------------------------------|
+| `AS2_EXACT_COMPARISON` | Boolean | `false` | Determines whether to apply exact comparisons |
+
+
+3D Triangulation module flags
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `TRI3_NAME`                  | String  | `regular`     | The 3D triangulation type; options are: `plain`, `regular`, `delaunay`, or `periodic3Delaunay` |
-| `TRI3_VERTEX_BASE_NAME`      | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
-| `TRI3_CELL_BASE_NAME`        | String  | `plain`       | Options are: `plain`, `plainWithInfo`, `regular`, `regualrWithInfo alphaShape`, `alphaShapeWithInfo`, `alphaShapeRegular`, `alphaShapeRegularWithInfo`, `fixedAlphaShape`, `fixedAlphaShapeWithInfo`, `fixedAlphaShapeRegular`, or `fixedAlphaShapeRegularWithInfo` |
-| `TRI3_TRAITS_NAME`           | String  | `kernel`      | The geometry traits of a 2D triangulation, either `kernel` or `periodic3Delaunay` |
 | `TRI3_CONCURRENCY_NAME`      | String  | `sequential`  | The concurrency method, either `sequential` or `parallel` |
 | `TRI3_LOCATION_POLICY_NAME`  | String  | `compact`     | The location policy, either `fast` or `compact` |
+|`TRI3_HIERARCHY`              | Boolean | `false`       | Determines whether to generate the binding for a hierarchy triangulation |
 
-3D Alpha Shape Arguments
+
+3D triangulation name options
+
+| `TRI3_NAME`        | Type                                                             |
+|--------------------|------------------------------------------------------------------|
+| `plain`            | `Triangulation_3<Traits , Tds , Slds>`                           |
+| `regular`          | `Regular_triangulation_3<Traits , Tds , Slds>`                   |
+| `delaunay`         | `Delaunay_triangulation_3<Traits , Tds , LocationPolicy , Slds>` |
+| `periodicPlain`    | `Periodic_3_triangulation_3<Traits , Tds>`                       |
+| `periodicRegular`  | `Periodic_3_regular_triangulation_3<Traits , Tds>`               |
+| `periodicDelaunay` | `Periodic_3_Delaunay_triangulation_3<Traits , Tds>`              |
+
+
+3D triangulation concurrency options
+
+| `TRI3_CONCURRENCY_NAME` | Type             |
+|-------------------------|------------------|
+| `sequential`            | `Sequential_tag` |
+| `parallel`              | `Parallel_tag`   |
+
+3D triangulation location policy options
+
+| `TRI3_LOCATION_POLICY_NAME` | Type               |
+|-----------------------------|--------------------|
+| `fast`                      | `Fast_location`    |
+| `compact`                   | `Compact_location` |
+
+3D Alpha Shape module flags
 
 | Name                         | Type    | Default       | Description |
 |------------------------------|---------|---------------|-------------|
 | `AS3_NAME`                   | String  | `plain`       | The 3D Alpha shape type, either `plain` or `fixed` |
 | `AS3_EXACT_COMPARISON`       | Boolean | `false`       | Determines whether to apply exact comparisons |
+
+
+3D Alpha Shapes types
+
+| `AS3_NAME` | Type                    |
+|------------|-------------------------|
+| `plain`    | `Alpha_shape_3<>`       |
+| `fixed`    | `Fixed_alpha_shape_3<>` |
 
 Spatial Searching Arguments
 

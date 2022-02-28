@@ -170,7 +170,7 @@ The **Python** attribute name of a bound entity of every module are gathered in 
 As mentioned above, the `cmake` flag `CGALPY_FIXED_LIBRARY_NAME` determines whether the name of the generated library is `CGALPY.so` or not. If not, it has the suffix `CGALPY_` followed by as many as substrings as modules, the bindings of which are enabled, separated by an underscore (`_`). Each such substring starts with the short name of the module in lower case followed by strings that maps to the selections for bindings within the module. Each such string is a single word that starts with a capital letter. For example, the name `CGALPY_kernelEpecInt_Arr2SegPlainPl` of a generated library, names a library that contains bindings for (i) the Exact-Predicate-Exact-Construction (EPEC) kernel module and intersections, and (ii) the 2D Arrangement module, where the `Arrangement_2<>` class template is instantiated with a traits class that handles segments and a plain DCEL, and point location queries.
 
 | Module                            | Name                      | Short Name |
-|-----------------------------------|---------------------------|------------|
+| :-------------------------------- | :------------------------ | :--------- |
 | 2D and 3D Kernel                  | `KERNEL`                  | `KER`      |
 | dD Geometry Kernel                | `KERNEL_D`                | `KERD`     |
 | 2D Arrangements on Surfaces       | `ARRANGEMENT_2`           | `ARR2`     |

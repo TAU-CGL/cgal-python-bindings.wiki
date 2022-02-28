@@ -300,15 +300,15 @@ a hierarchy triangulation |
 
 2D triangulation name options
 
-| `TRI2_NAME`           | Type                                                       |
-|-----------------------|------------------------------------------------------------|
-| `plain`               | Triangulation_2<Traits , Tds>`                             |
-| `regular`             | Regular_triangulation_2<Traits , Tds>`                     |
-| `delaunay`            | Delaunay_triangulation_2<Traits , Tds>`                    |
-| `constrained`         | Constrained_triangulation_2<Traits , Tds , Itag>`          |
-| `constrainedDelaunay` | Constrained_Delaunay_triangulation_2<Traits , Tds , Itag>` |
-| `periodicPlain`       | Periodic_2_triangulation_2<Traits , Tds>`                  |
-| `periodicDelaunay`    | Periodic_2_Delaunay_triangulation_2<Traits , Tds>`         |
+| `TRI2_NAME`           | Type                                                        |
+|-----------------------|-------------------------------------------------------------|
+| `plain`               | `Triangulation_2<Traits , Tds>`                             |
+| `regular`             | `Regular_triangulation_2<Traits , Tds>`                     |
+| `delaunay`            | `Delaunay_triangulation_2<Traits , Tds>`                    |
+| `constrained`         | `Constrained_triangulation_2<Traits , Tds , Itag>`          |
+| `constrainedDelaunay` | `Constrained_Delaunay_triangulation_2<Traits , Tds , Itag>` |
+| `periodicPlain`       | `Periodic_2_triangulation_2<Traits , Tds>`                  |
+| `periodicDelaunay`    | `Periodic_2_Delaunay_triangulation_2<Traits , Tds>`         |
 
 
 2D Alpha Shapes module flags

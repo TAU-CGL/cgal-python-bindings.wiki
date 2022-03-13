@@ -50,6 +50,7 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > pip3 install --user pipenv
 > pip3 install --user pytest
 > pip3 install --user pybind11
+> pip3 install --user build
 > pip3 install --user sphinx
 > pip3 install --user sphinx_rtd_theme
 
@@ -70,6 +71,7 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > pip3.8 install --user pipenv
 > pip3.8 install --user pytest
 > pip3.8 install --user pybind11
+> pip3.8 install --user build
 > pip3.8 install --user sphinx
 > pip3.8 install --user sphinx_rtd_theme
 

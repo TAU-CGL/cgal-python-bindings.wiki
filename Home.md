@@ -96,7 +96,7 @@ Python bindings requires **Boost** version 1.73 or higher. If **Boost** 1.73 or 
 
 ##### Install **Boost** From Sources
 
-The following installs version 1.72 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
+The following installs version 1.73 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
 
 ```
 #!bash

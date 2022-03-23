@@ -61,10 +61,7 @@ If Python 3.8 is the default version for your Ubuntu distribution, proceed to in
 
 Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Install **Python** modules via **Pip**.
 
-
 ```
-#!bash
-
 # Install Python 3
 > sudo apt update
 > sudo apt install -y python3 python3-dev
@@ -87,14 +84,11 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > pip3 install --user build
 > pip3 install --user sphinx
 > pip3 install --user sphinx_rtd_theme
-
 ```
 
 ##### Install **Python** 3.8 via PPA
 
 ```
-#!bash
-
 > add-apt-repository ppa:deadsnakes/ppa
 > sudo apt update
 > sudo apt install -y python3.8 python3.8-dev

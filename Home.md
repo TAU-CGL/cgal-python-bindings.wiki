@@ -1,7 +1,7 @@
 [TOC]
 
 - [User guide](#markdown-header-user-guide)
-  - [Installing](#markdown-header-installing)
+	- [Installing](#markdown-header-installing)
 
 # User Guide
 

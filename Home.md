@@ -29,12 +29,11 @@ Then, you should be able to execute the program `<CGALPY_DIR>/src/python_scripts
 
 At some point you will need bindings for additional instances (I assume); see Section [**CGAL** Bindings](#markdown-header-cgal-bindings) for the relevant instructions.
 
-If you want, you can also build the cpp documentation (less important at this point) and the Python documentation:
+If you want, you can also build the cpp documentation (less important at this point) and the Python documentation, type:
 
     make doc
 
 The Python manual is generated under `src/libs/cgalpy/CGALPY/build/html/`.
-
 
 ## Installing
 

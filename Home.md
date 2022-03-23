@@ -1,7 +1,7 @@
-[TOC]
-
 - [User guide](#markdown-header-user-guide)
 	- [Installing](#markdown-header-installing)
+        - [**CGAL** Bindings](#markdown-header-cgal-bindings)
+        - [Benching](#markdown-header-benching)
 
 # User Guide
 

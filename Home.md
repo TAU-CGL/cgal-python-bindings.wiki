@@ -1,6 +1,9 @@
 [TOC]
 
-# CGAL Python Bindings 
+- [User guide](#markdown-header-user-guide)
+  - [Installing](#markdown-header-installing)
+
+# User Guide
 
 This repository contains **Python** binding for **CGAL** components (written in C++).
 It also contains examples, tests, and benchmarks.

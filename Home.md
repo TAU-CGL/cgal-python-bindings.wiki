@@ -10,14 +10,14 @@ It also contains examples, tests, and benchmarks.
 
 Let's say that you would like to generate bindings for the *2D/3D Kernel* and *2D Arrangements* packages, and in particular for the following:
 
-    'Kernel', and
-    'CGAL::Arrangement<GeometryTraits, Dcel>'
+* `Kernel`, and
+* CGAL::Arrangement<GeometryTraits, Dcel>
 
 where,
 
-    'Kernel' is 'CGAL::Exact_predicate_exact_construction_kernel',
-    'GeometryTraits is CGAL::Arr_segment_traits_2<Kernel>', and 
-    'Dcel' is the default 'DCEL'.
+    Kernel is CGAL::Exact_predicate_exact_construction_kernel,
+    GeometryTraits is CGAL::Arr_segment_traits_2<Kernel>, and 
+    Dcel is the default 'DCEL.
 
 ## Installing
 

@@ -1,9 +1,9 @@
 # CGAL Python Bindings 
 
 ## Table of Contents
-* [Installing](../../cgal-python-bindings/wiki/Installing)
-* [Running](../../cgal-python-bindings/wiki/Running)
-* [Benchmarking](../../cgal-python-bindings/wiki/Benchmarking)
+* [Installing](#Installing)
+* [Running](#Running)
+* [Benchmarking](#Benchmarking)
 
 This repository contains **Python** binding for **CGAL** components (written in C++).
 It also contains examples, tests, and benchmarks.

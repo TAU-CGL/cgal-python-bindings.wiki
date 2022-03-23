@@ -11,13 +11,30 @@ It also contains examples, tests, and benchmarks.
 Let's say that you would like to generate bindings for the *2D/3D Kernel* and *2D Arrangements* packages, and in particular for the following:
 
 * `Kernel`, and
-* CGAL::Arrangement<GeometryTraits, Dcel>
+* `CGAL::Arrangement<GeometryTraits, Dcel>`
 
 where,
 
-    Kernel is CGAL::Exact_predicate_exact_construction_kernel,
-    GeometryTraits is CGAL::Arr_segment_traits_2<Kernel>, and 
-    Dcel is the default 'DCEL.
+* `Kernel` is `CGAL::Exact_predicate_exact_construction_kernel`,
+* `GeometryTraits` is `CGAL::Arr_segment_traits_2<Kernel>`, and 
+* `Dcel` is the default 'DCEL.
+
+If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the root directory of CGAL. Create a build directory and go there. Assuming you have all dependencies install, type:
+
+    cmake -C <CGALPY_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_DIR>
+    make -j4
+    pip3 install --user src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
+
+Then, you should be able to execute the program `<CGALPY_DIR>/src/python_scripts/cgalpy_examples/aos2.py`, where `<CGALPY_DIR>` points at the root of the local clone.
+
+At some point you will need bindings for additional instances (I assume); see Section [**CGAL** Bindings](#markdown-header-cgal-bindings) for the relevant instructions.
+
+If you want, you can also build the cpp documentation (less important at this point) and the Python documentation:
+
+    make doc
+
+The Python manual is generated under `src/libs/cgalpy/CGALPY/build/html/`.
+
 
 ## Installing
 

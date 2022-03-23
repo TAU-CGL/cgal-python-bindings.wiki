@@ -19,21 +19,31 @@ where,
 * `GeometryTraits` is `CGAL::Arr_segment_traits_2<Kernel>`, and 
 * `Dcel` is the default 'DCEL.
 
-If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the root directory of CGAL. Create a build directory and go there. Assuming you have all dependencies install, type:
+If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the root directory of CGAL. Let the environment variable `<CGALPY_DIR>` point at the root of the local clone. Create a build directory and go there. Assuming you have all dependencies install, type:
 
     cmake -C <CGALPY_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_DIR>
     make -j4
     pip3 install --user src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
 
-Then, you should be able to execute the program `<CGALPY_DIR>/src/python_scripts/cgalpy_examples/aos2.py`, where `<CGALPY_DIR>` points at the root of the local clone.
+Then, you should be able to execute the program `<CGALPY_DIR>/src/python_scripts/cgalpy_examples/aos2.py`. 
 
 At some point you will need bindings for additional instances (I assume); see Section [**CGAL** Bindings](#markdown-header-cgal-bindings) for the relevant instructions.
 
-If you want, you can also build the cpp documentation (less important at this point) and the Python documentation, type:
+If you are a developer and would like to build the *cpp* documentation, type:
+
+    make CGALPY_CPP_DOC
+
+If you would like to build the Python documentation, type:
+
+    make CGALPY_DOC
+
+The Python html manual pages are generated under `src/libs/cgalpy/CGALPY/build/html/`. The pdf single file is generated under `src/libs/cgalpy/CGALPY/build/latex/`.
+
+Observe that the `CGALPY` prefix in the target of the above `make` is the binding library based name; this name can be different then `CGALPY`, and depends on your selections; see Section [**CGAL** Bindings](#markdown-header-cgal-bindings).
+
+If you would like to build the documentation for both, type:
 
     make doc
-
-The Python manual is generated under `src/libs/cgalpy/CGALPY/build/html/`.
 
 ## Installing
 

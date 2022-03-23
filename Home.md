@@ -1,15 +1,13 @@
-# About CGAL TAU Python Bindings 
+# CGAL Python Bindings 
+
+## Table of Contents
+* Chapters
+** [Installing](Installing)
+** [Running](Running)
+** [Benchmarking](Benchmarking)
 
 This repository contains **Python** binding for **CGAL** components (written in C++).
 It also contains examples, tests, and benchmarks.
-
-We have compared three different products to create Python bindings, namely:
-
-1. **Boost.Python**
-2. **Pybind11**
-3. **Swig**
-
-We have concluded that **Boost.Python** has an advantage over its rivals. **Swig** uses a proprietary dedicated language to describe the bindings. It supports bindings to many scripting languages. However, this profusion is not an advantage for us, as we are only interested in **Python**. **Pybind11** and **Boost Python** use C++ generic programming to describe the bindings. They have the same interface. While **Pybind11** exploits more generic-programming features, it is less efficient space- and time- wise. **Pybind11** is headers only, and does not depend on anything, while **Boost Python** depends on, well, **Boost**. However, **CGAL** already depends on **Boost**; thus, this dependency cannot be lifted anyway.
 
 ## Installing
 
@@ -381,6 +379,14 @@ Spatial Searching Arguments
 |------------------------------|---------|---------------|-------------|
 | `SPATIAL_SEARCHING_DIMENSION`| Integer  | `2`       | The dimension of spatial searching related classes |
 
-## Benchmarks
+## Benchmarking
+
+We have compared three different products to create Python bindings, namely:
+
+1. **Boost.Python**
+2. **Pybind11**
+3. **Swig**
+
+We have concluded that **Boost.Python** has an advantage over its rivals. **Swig** uses a proprietary dedicated language to describe the bindings. It supports bindings to many scripting languages. However, this profusion is not an advantage for us, as we are only interested in **Python**. **Pybind11** and **Boost Python** use C++ generic programming to describe the bindings. They have the same interface. While **Pybind11** exploits more generic-programming features, it is less efficient space- and time- wise. **Pybind11** is headers only, and does not depend on anything, while **Boost Python** depends on, well, **Boost**. However, **CGAL** already depends on **Boost**; thus, this dependency cannot be lifted anyway.
 
 ## Tests

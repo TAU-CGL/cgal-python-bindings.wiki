@@ -17,7 +17,7 @@ where,
 
 * `Kernel` is `CGAL::Exact_predicate_exact_construction_kernel`,
 * `GeometryTraits` is `CGAL::Arr_segment_traits_2<Kernel>`, and 
-* `Dcel` is the default 'DCEL.
+* `Dcel` is the default DCEL.
 
 If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the root directory of CGAL. Let the environment variable `<CGALPY_DIR>` point at the root of the local clone. Create a build directory and go there. Assuming you have all dependencies install, type:
 

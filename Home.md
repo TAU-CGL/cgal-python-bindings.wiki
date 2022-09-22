@@ -19,9 +19,9 @@ where,
 * `GeometryTraits` is `CGAL::Arr_segment_traits_2<Kernel>`, and 
 * `Dcel` is the default DCEL.
 
-If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the root directory of CGAL. Let the environment variable `<CGALPY_DIR>` point at the root of the local clone. Create a build directory and go there. Assuming you have all dependencies install, type:
+If you install CGAL from sources, set the environment variable `CGAL_DIR` to point at the CGAL build directory. Let the environment variable `<CGALPY_SRC_DIR>` point at the root of the local clone. Create a build directory and go there. Assuming you have all dependencies install, type:
 
-    cmake -C <CGALPY_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_DIR>
+    cmake -C <CGALPY_SRC_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_SRC_DIR>
     make -j4
     pip3 install --user src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
 

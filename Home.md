@@ -25,7 +25,7 @@ If you install CGAL from sources, don't forget to set the environment variable `
     make -j4
     pip3 install --user src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
 
-Then, you should be able to execute the program `<CGALPY_DIR>/src/python_scripts/cgalpy_examples/aos2.py`. 
+Then, you should be able to execute the program `<CGALPY_SRC_DIR>/src/python_scripts/cgalpy_examples/aos2.py`. 
 
 At some point you will need bindings for additional instances (I assume); see Section [**CGAL** Bindings](#markdown-header-cgal-bindings) for the relevant instructions.
 

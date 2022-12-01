@@ -106,7 +106,7 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 
 ### **Boost**
 
-**Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components. If not installed already though, install the **Python** component `python38`.
+**Boost** is a dependency of **CGAL**. When you install **CGAL**, it is recommended installing all **Boost** components.
 
 #### **Ubuntu** 
 
@@ -120,33 +120,33 @@ Python bindings requires **Boost** version 1.73 or higher. If **Boost** 1.73 or 
 
 ##### Install **Boost** From Sources
 
-The following installs version 1.73 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
+The following installs version 1.79 to /usr/local. While only the Boost libraries bellow are required, it is recommended that you install all.
 
 ```
 # Install Boost
 > mkdir -p ~/tmp/src/boost
 > cd ~/tmp/src
-> curl -SL boost_1_73_0.tar.gz https://sourceforge.net/projects/boost/files/boost/1.73.0/boost_1_73_0.tar.gz | tar -xzC boost
-> cd ~/tmp/src/boost/boost_1_73_0
-> ./bootstrap.sh --with-python=python3.7 --with-python-version=3.7
-> ./b2 --with=all -j4
+> curl -SL boost_1_79_0.tar.gz https://sourceforge.net/projects/boost/files/boost/1.79.0/boost_1_79_0.tar.gz | tar -xzC boost
+> cd ~/tmp/src/boost/boost_1_79_0
+> ./bootstrap.sh
+> ./b2 --with=all cxxstd=17 -j4
 # Install to /usr/local
 > sudo ./b2 install
 # Clean
 > rm -rf ~/tmp/src/boost
 ```
 
-### **Pybind11**
+### **nanobind**
 
-**Pybind11** is used only by the benchmark to compare the performance of the various binding methods. It is not needed if you are only interested in the **CGAL** bindings themselves. **Pybind11** is a header-only product.
+**nanobind** is a header-only product.
 
-The `PYBIND11_DIR` environment variable is used by the `CMakeLists.txt` file to build the **Pybind11** bindings.
+The `nanobind_DIR` environment variable is used by the `CMakeLists.txt` file to build the bindings.
 
 ```
 # Obtain the pybind11 sources
-> git clone https://github.com/pybind/pybind11.git
-# Set the PYBIND11_DIR  environment variable to point at the header directory
-> export PYBIND11_DIR <pybind11-root-directory>/include
+> git@github.com:wjakob/nanobind.git
+# Set the nanobind_DIR  environment variable to point at the header directory
+> export nanobind_DIR <nanobind-root-directory>/include
 ```
 
 ### **cmake**
@@ -225,6 +225,9 @@ As mentioned above, the `cmake` flag `CGALPY_FIXED_LIBRARY_NAME` determines whet
 | Spatial searching                 | `SPATIAL_SEARCHING`       | `SS`       |
 | 2D Triangulations                 | `TRIANGULATION_2`         | `TRI2`     |
 | 3D Triangulations                 | `TRIANGULATION_3`         | `TRI3`     |
+| Surface mesh                      | `SURFACE_MESH`            | `SM`       |
+| 3D Polyhedral Surfaces            | `POLYHEDRON_3`            | `POL3`     |
+| Polygon Mesh Processing           | `POLYGON_MESH_PROCESSING` | `PMP`      |
 
 The generated library is dynamically linked—it must be so. However, the library itself can be compiled of either static or dynamic (dependent) libraries. If you intend to generate and use just a single library that contains the bindings, you have the freedom to choose between generating a library compiled of static libraries or dynamic libraries. However, if you intend to generate and use several libraries in a single **Python** module, it is recommended that you use libraries compiled of dynamic libraries. (Otherwise, different generated libraries might be compiled of conflicting static libraries.) The `cmake` flag  `CGALPY_USE_SHARED_LIBS` indicates whether the generated library is compiled of static or dynamic libraries; it is `true` by default.
 

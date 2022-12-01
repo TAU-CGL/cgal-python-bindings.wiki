@@ -260,6 +260,10 @@ Binding selection
 | `SPATIAL_SEARCHING_BINDINGS`       | Boolean | `false` | Determines whether to generate bindings for spatial searching instances |
 | `TRIANGULATION_2_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 2D triangulation instances |
 | `TRIANGULATION_3_BINDINGS`         | Boolean | `false` | Determines whether to generate bindings for 3D triangulation instances |
+| `SURFACE_MESH_BINDINGS`            | Boolean | `false` | Determines whether to generate bindings for surface mesh instances|
+
+| `POLYHEDRON_3_BINDINGS`            | Boolean | `false` | Determines whether to generate bindings for 3D polyhedral surfaces instances|
+| `POLYGON_MESH_PROCESSING_BINDINGS` | Boolean | `false` | Determines whether to generate bindings for polygon mesh procesing instances|
 
 Kernel module flags
 

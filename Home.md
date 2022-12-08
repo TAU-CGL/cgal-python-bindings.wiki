@@ -145,6 +145,7 @@ The `nanobind_DIR` environment variable is used by the `CMakeLists.txt` file to 
 ```
 # Obtain the pybind11 sources
 > git@github.com:wjakob/nanobind.git
+> git submodule update --init
 # Set the nanobind_DIR  environment variable to point at the header directory
 > export nanobind_DIR <nanobind-root-directory>/include
 ```

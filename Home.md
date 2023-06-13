@@ -23,7 +23,7 @@ If you install CGAL from sources, don't forget to set the environment variable `
 
     cmake -C <CGALPY_SRC_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_SRC_DIR>
     make -j4
-    pip install src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
+    pip install src/libs/cgalpy/dist/CGALPY-1.0.0-cp38-cp38-linux_x86_64.whl
 
 Then, you should be able to execute the program `<CGALPY_SRC_DIR>/src/python_scripts/cgalpy_examples/aos2.py`, where `<CGALPY_SRC_DIR>` is the root of your clone.. 
 

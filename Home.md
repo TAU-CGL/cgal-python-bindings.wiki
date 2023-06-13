@@ -23,9 +23,29 @@ If you install CGAL from sources, don't forget to set the environment variable `
 
     cmake -C <CGALPY_SRC_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake <CGALPY_SRC_DIR>
     make -j4
-    pip3 install --user src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
+    pip install src/libs/cgalpy/dist/CGALPY-1.0-py3-none-any.whl
 
-Then, you should be able to execute the program `<CGALPY_SRC_DIR>/src/python_scripts/cgalpy_examples/aos2.py`. 
+Then, you should be able to execute the program `<CGALPY_SRC_DIR>/src/python_scripts/cgalpy_examples/aos2.py`, where `<CGALPY_SRC_DIR>` is the root of your clone.. 
+
+The cmake script `<CGALPY_SRC_DIR>/cmake/tests/release/aos2_epec_fixed_release.cmake` sets the flags
+that are needed for the generation of bindings used in the Python script 
+`<CGALPY_SRC_DIR>/src/python_scripts/cgalpy_examples/aos2.py`. Additional python programs that exploit 
+the bindings reside under `<CGALPY_SRC_DIR>/src/python_scripts`. Naturally, different bindings are
+needed for different Python scripts.
+
+### Notes
+1. The name of the generated `whl` file is platform dependant.
+2. If you are operating in a conda virtual environment on Window, set the environment variable
+`CONDA_DLL_SEARCH_MODIFICATION_ENABLE` to 1 apriori.
+3. If you are not operating in a virtual environment, consider installing as user:
+
+        pip install --user src/libs/cgalpy/dist/CGALPY-1.0.0-cp38-cp38-linux_x86_64.whl
+    
+4. If you repeat the installation, don't forget to force overidding the new bindings:
+
+        pip install --user --force-reinstall src/libs/cgalpy/dist/CGALPY-1.0.0-cp38-cp38-linux_x86_64.whl
+
+### Additional Targets
 
 At some point you will need bindings for additional instances (I assume); see Section [**CGAL** Bindings](#markdown-header-cgal-bindings) for the relevant instructions.
 
@@ -66,24 +86,24 @@ Install **Pip** once via a dedicated procedure and then upgrade via **Pip**. Ins
 > sudo apt update
 > sudo apt install -y python3 python3-dev
 # Verify
-> python3 --version
+> python --version
 # Set up your system to build binary Python packages
 # Install Pip
 > curl -LO https://bootstrap.pypa.io/get-pip.py
-> python3 get-pip.py --user
+> python get-pip.py --user
 # Upgrade (not really necessary---already up-to-date)
-> pip3 install -U pip --user
+> pip install -U pip --user
 # Verify
-> pip3 --version
-> which pip3
+> pip --version
+> which pip
 # Install popular Python packages
-> pip3 install --user numpy
-> pip3 install --user pipenv
-> pip3 install --user pytest
-> pip3 install --user pybind11
-> pip3 install --user build
-> pip3 install --user sphinx
-> pip3 install --user sphinx_rtd_theme
+> pip install --user numpy
+> pip install --user pipenv
+> pip install --user pytest
+> pip install --user pybind11
+> pip install --user build
+> pip install --user sphinx
+> pip install --user sphinx_rtd_theme
 ```
 
 ##### Install **Python** 3.8 via PPA

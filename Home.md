@@ -246,6 +246,7 @@ As mentioned above, the `cmake` flag `CGALPY_FIXED_LIBRARY_NAME` determines whet
 | Spatial searching                 | `SPATIAL_SEARCHING`       | `SS`       |
 | 2D Triangulations                 | `TRIANGULATION_2`         | `TRI2`     |
 | 3D Triangulations                 | `TRIANGULATION_3`         | `TRI3`     |
+| dD Triangulations                 | `TRIANGULATION`           | `TRI3d`     |
 | Surface mesh                      | `SURFACE_MESH`            | `SM`       |
 | 3D Polyhedral Surfaces            | `POLYHEDRON_3`            | `POL3`     |
 | Polygon Mesh Processing           | `POLYGON_MESH_PROCESSING` | `PMP`      |
